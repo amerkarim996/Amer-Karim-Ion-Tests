@@ -1,0 +1,12 @@
+{
+  "name": "amer-karim-ion-tests",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Ion tests: flame colours, hydroxide precipitates and gas tests, with a seeded quiz, by Amer Karim",
+  "type": "commonjs",
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "MIT",
+  "author": "Amer Karim"
+}
